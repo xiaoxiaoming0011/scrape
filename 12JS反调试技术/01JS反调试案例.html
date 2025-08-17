@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JS反调试</title>
+</head>
+<body>
+<script>
+    //通过debugger断点定时递归实现无限反调试
+    // function Debugging() {
+    //     //通过定时任务，每隔一段时间检查一次是否打开了调试器
+    //     debugger
+    //     setInterval(Debugging, 1000);
+    // }
+    //
+    // Debugging();
+
+
+    // 控制台自动清屏，干扰console.log调试
+    function starClearConsole(){
+        //每隔一秒清除一次控制台内容
+        setInterval(function (){
+            console.clear();
+        },1000)
+    }
+    starClearConsole()
+</script>
+
+</body>
+</html>

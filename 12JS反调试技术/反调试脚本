@@ -1,0 +1,28 @@
+// ==UserScript==
+// @name         JS反爬
+// @namespace    http://tampermonkey.net/
+// @version      2024-06-17
+// @description  try to take over the world!
+// @author       You
+// @match        https://www.aqistudy.cn/
+// @icon         data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+// @grant        none
+// ==/UserScript==
+
+(function() {
+    'use strict';
+
+    // Your code here...
+    //将禁用的右键和发F12释放出来
+
+    document.onkeydow= function(){}
+
+    document.oncontextmenu = function(){}
+    //将调试检测的函数改为空函数
+    unsafeWindow.endebug = function(){}
+    unsafeWindow.txsdefwsw = function(){}
+    //关闭清除屏幕的定时器
+    clearInterval(f)
+
+
+})();

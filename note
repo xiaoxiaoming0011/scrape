@@ -1,0 +1,7 @@
+1.检查请求头中User-Agent是否是一个正常的浏览器的User-Agent
+    解决方案：在请求时自己设置请求头中的User-Agent
+
+
+2.检查请求的来源(请求头中的Referer属性)（这个请求发送之前在打开是哪一个页面） -- 防盗页面
+    解决方案：抓包看一下请求发送的时候，浏览器传递Referer值是什么，然后在代码中的的请求头里面加上对应的值
+'Referer':'https://passport.china.com/logon'
